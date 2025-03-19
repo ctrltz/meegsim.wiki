@@ -9,6 +9,7 @@ This could be potentially be done with GitHub Actions, but here's a checklist fo
 3. Copy the changelog for the new version to `docs/changelog/*version*.md` and include it in the `docs/development/whats_new.rst`.
 4. Update the contents of `docs/_static/versions.json`: make the new version stable and preferred.
 5. Upload the package to PyPI.
+6. Make a release on GitHub.
 
 After the release:
 
